@@ -1,0 +1,4 @@
+# Build outputs
+*.exe
+*.obj
+*.res

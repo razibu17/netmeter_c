@@ -1,0 +1,11 @@
+// Resource script: describes extra data to build into the .exe.
+// The resource compiler (rc.exe) turns it into netmeter.res, which the
+// linker then adds to the program.
+
+// Icon number 1. Explorer and the taskbar use the first icon of an .exe,
+// and wWinMain loads it for the window with MAKEINTRESOURCEW(1).
+1 ICON "assets/icon.ico"
+
+// The application manifest (resource type 24 = RT_MANIFEST, number 1).
+// It tells Windows that we handle high-DPI screens ourselves.
+1 24 "netmeter.manifest"
